@@ -10,12 +10,20 @@ collections:
   articles:
     output: true
     permalink: /articles/:path/
+  visuals:
+    output: true
+    permalink: /images/:path/
 defaults:
   - scope:
       path: ""
       type: "articles"
     values:
       layout: "article"
+  - scope:
+      path: ""
+      type: "visuals"
+    values:
+      layout: "visual"
   - scope:
       path: "_articles/patents"
       type: "articles"

@@ -1,0 +1,10 @@
+<a class="visual-card" href="{{ include.visual.url | relative_url }}">
+  <div class="visual-card-image"><img src="{{ include.visual.image | relative_url }}" alt="{{ include.visual.image_alt | escape }}" loading="lazy"></div>
+  <div class="visual-card-copy">
+    <p class="visual-style-label">{{ include.visual.style_name | escape }} <span>·</span> {{ include.visual.style_family | escape }}</p>
+    <h3>{{ include.visual.title | escape }}</h3>
+    <p>{{ include.visual.summary | escape }}</p>
+    <span class="visual-read-link">לתמונה ולהסבר <b>←</b></span>
+    <span class="visual-source-line">בהשראת: {{ include.visual.article_title | escape }}</span>
+  </div>
+</a>

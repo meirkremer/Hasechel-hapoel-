@@ -1,0 +1,41 @@
+---
+layout: default
+---
+<article class="visual-page">
+  <header class="visual-page-header">
+    <a class="visual-back-link" href="{{ '/sectors/images.html' | relative_url }}">← לכל הניסויים במעבדת הדימויים</a>
+    <p class="eyebrow"><span></span> מעבדת הדימויים · ניסוי חזותי</p>
+    <h1>{{ page.title | escape }}</h1>
+    <div class="visual-meta">
+      <span class="visual-style-pill">{{ page.style_name | escape }}</span>
+      <span>{{ page.style_family | escape }}</span>
+      <time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: "%d.%m.%Y" }}</time>
+    </div>
+  </header>
+  <figure class="visual-main-figure">
+    <img src="{{ page.image | relative_url }}" alt="{{ page.image_alt | escape }}" fetchpriority="high">
+    <figcaption>יצירה שנוצרה בבינה מלאכותית במסגרת חקירת סגנונות חזותיים. אין מדובר בתיעוד מצולם של אירוע או באיור מדעי.</figcaption>
+  </figure>
+  <section class="visual-style-context">
+    <div>
+      <p class="eyebrow"><span></span> הסגנון שנבחר באקראי</p>
+      <h2>{{ page.style_name | escape }}</h2>
+      <p>{{ page.style_description | escape }}</p>
+    </div>
+    <div class="visual-style-facts">
+      <span>משפחת סגנון</span><strong>{{ page.style_family | escape }}</strong>
+      <span>מזהה ניסוי</span><strong>{{ page.style_slug | escape }}</strong>
+    </div>
+  </section>
+  <div class="visual-explanation article-body">{{ content }}</div>
+  <aside class="visual-related-article">
+    <p class="eyebrow"><span></span> הכתבה שהיוותה השראה</p>
+    <h2>{{ page.article_title | escape }}</h2>
+    <p>התמונה אינה תחליף לכתבה: היא פרשנות חזותית לרעיון מתוכה. לקריאת המקור וההקשר המלא.</p>
+    <a href="{{ page.article_url | relative_url }}">לקריאת הכתבה המלאה <b>←</b></a>
+  </aside>
+  <nav class="article-footer-nav" aria-label="ניווט במעבדת הדימויים">
+    <a href="{{ '/sectors/images.html' | relative_url }}">← חזרה למעבדת הדימויים</a>
+    <a href="{{ '/' | relative_url }}">לעמוד המהדורה</a>
+  </nav>
+</article>

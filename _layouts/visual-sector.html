@@ -1,0 +1,19 @@
+---
+layout: default
+---
+<section class="section visual-sector-section">
+  <div class="section-heading">
+    <div><p class="eyebrow"><span></span> {{ page.eyebrow }}</p><h2>{{ page.title }}</h2></div>
+    <span class="section-index"><a href="{{ '/' | relative_url }}">חזרה למהדורה ←</a></span>
+  </div>
+  {% assign visuals = site.visuals | sort: "date" | reverse %}
+  {% if visuals.size > 0 %}
+    <div class="visual-grid">
+      {% for visual in visuals %}
+        {% include visual-card.html visual=visual %}
+      {% endfor %}
+    </div>
+  {% else %}
+    <div class="empty-state"><h2>המעבדה עדיין מתכוננת</h2><p>הניסוי הראשון יופיע כאן לאחר יצירת תמונה והעלאת קובץ Markdown מתאים.</p></div>
+  {% endif %}
+</section>
