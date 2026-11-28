@@ -1,6 +1,7 @@
 ---
 layout: default
 ---
+{% assign related_article = site.articles | where: "title", page.article_title | first %}
 <article class="visual-page">
   <header class="visual-page-header">
     <a class="visual-back-link" href="{{ '/sectors/images.html' | relative_url }}">← לכל הניסויים במעבדת הדימויים</a>
@@ -32,7 +33,11 @@ layout: default
     <p class="eyebrow"><span></span> הכתבה שהיוותה השראה</p>
     <h2>{{ page.article_title | escape }}</h2>
     <p>התמונה אינה תחליף לכתבה: היא פרשנות חזותית לרעיון מתוכה. לקריאת המקור וההקשר המלא.</p>
+{% if related_article %}
+    <a href="{{ related_article.url | relative_url }}">לקריאת הכתבה המלאה <b>←</b></a>
+    {% else %}
     <a href="{{ page.article_url | relative_url }}">לקריאת הכתבה המלאה <b>←</b></a>
+    {% endif %}
   </aside>
   <nav class="article-footer-nav" aria-label="ניווט במעבדת הדימויים">
     <a href="{{ '/sectors/images.html' | relative_url }}">← חזרה למעבדת הדימויים</a>
