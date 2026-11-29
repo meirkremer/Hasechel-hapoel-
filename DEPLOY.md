@@ -1,3 +1,3 @@
-# פריסה
+# Deployment
 
-קובץ זה נועד להפעיל מחדש את תהליך הפריסה לאחר הפעלת GitHub Pages במצב GitHub Actions.
+Site deploys automatically on push to main via GitHub Actions.
