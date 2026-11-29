@@ -49,3 +49,40 @@
 .visual-card-copy>p:not(.visual-style-label){font-size:12px;line-height:1.8;color:var(--muted);margin:0}
 .visual-card-copy .visual-read-link{margin-top:12px}
 @media(max-width:700px){.visual-edition-feature{grid-template-columns:1fr;gap:20px}.visual-edition-copy h3{font-size:34px}.visual-style-context{grid-template-columns:1fr;gap:15px}.visual-style-facts{display:grid;grid-template-columns:auto 1fr;column-gap:12px;align-items:baseline}.visual-style-facts strong{margin-bottom:5px}.visual-grid{grid-template-columns:1fr;gap:24px}.visual-page{width:calc(100% - 36px);padding-top:32px}.visual-page-header h1{font-size:42px}.visual-explanation p{font-size:14px}.visual-related-article{padding:20px}.visual-page .article-footer-nav{flex-direction:column}}
+
+
+/* Visual content follows the same restrained editorial language */
+.home-visual-section .eyebrow{display:block}
+.visual-page,.visual-sector-page{color:#222}
+.visual-page{width:min(900px,calc(100% - 48px));padding:38px 0 75px}
+.visual-page-header{max-width:780px;margin:0 auto 24px}
+.visual-back-link{color:#666;font-size:11px;text-decoration:none}
+.visual-back-link:hover{text-decoration:underline;text-underline-offset:3px}
+.visual-page-header .eyebrow{display:block;color:#777;font-size:11px;letter-spacing:0}
+.visual-page-header h1{font-weight:600;letter-spacing:-.03em}
+.visual-style-pill{background:#f3f3f1;color:#555;border:1px solid #ddd}
+.visual-main-figure img{background:#f2f2ef}
+.visual-main-figure figcaption{font-size:11px;color:#777}
+.visual-style-context{border-top:1px solid #333;border-bottom:1px solid #ddd}
+.visual-style-context h2,.visual-explanation h2,.visual-related-article h2{font-family:"Noto Serif Hebrew",Georgia,serif;font-weight:600}
+.visual-style-context p:not(.eyebrow),.visual-explanation p{color:#4d4d4d}
+.visual-related-article{background:#f7f7f5;border-right:2px solid #888}
+.visual-related-article a{color:#333}
+.visual-sector-page{width:min(900px,calc(100% - 64px));margin:0 auto;padding:42px 0 80px}
+.visual-sector-page .sector-page-header{display:flex;align-items:baseline;justify-content:space-between;gap:20px}
+.visual-sector-page .sector-page-header h1{font:600 clamp(34px,5vw,49px)/1.25 "Noto Serif Hebrew",Georgia,serif;margin:0}
+.visual-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:28px 24px}
+.visual-card{border-bottom:1px solid #ddd}
+.visual-card-image{background:#f1f1ee}
+.visual-card-copy h3{font-weight:600}
+.visual-card-copy>p:not(.visual-style-label){font-size:13px;color:#666}
+.visual-style-label{color:#777;font-weight:500}
+.visual-read-link{color:#444}
+.visual-source-line{color:#888;border-color:#ddd}
+@media(max-width:700px){
+ .visual-page{width:calc(100% - 36px);padding:28px 0 55px}
+ .visual-page-header h1{font-size:37px}
+ .visual-sector-page{width:calc(100% - 36px);padding:30px 0 55px}
+ .visual-sector-page .sector-page-header{align-items:flex-start;flex-direction:column;gap:8px}
+ .visual-grid{grid-template-columns:1fr;gap:23px}
+}
