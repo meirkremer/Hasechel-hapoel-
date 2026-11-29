@@ -28,22 +28,15 @@ description: "כתבות, רעיונות ותגליות ממגוון תחומי 
   </section>
 {% endif %}
 
-{% assign latest_articles = "" | split: "" %}
-{% for sector in site.data.sectors %}
-  {% unless sector.slug == "images" %}
-    {% assign sector_articles = site.articles | where: "sector", sector.slug | sort: "date" | reverse %}
-    {% assign sector_latest = sector_articles | first %}
-    {% if sector_latest %}
-      {% assign latest_articles = latest_articles | push: sector_latest %}
-    {% endif %}
-  {% endunless %}
-{% endfor %}
-{% assign latest_articles = latest_articles | sort: "date" | reverse %}
+{% assign all_articles = site.articles | sort: "date" | reverse %}
 <section class="home-articles-section" id="articles" aria-label="הכתבות האחרונות">
-  {% if latest_articles.size > 0 %}
+  {% if all_articles.size > 0 %}
     <div class="article-list">
-      {% for article in latest_articles %}
-        {% include article-content.html article=article %}
+      {% for article in all_articles %}
+        {% assign sector_latest = site.articles | where: "sector", article.sector | sort: "date" | reverse | first %}
+        {% if sector_latest.url == article.url %}
+          {% include article-content.html article=article %}
+        {% endif %}
       {% endfor %}
     </div>
   {% else %}
