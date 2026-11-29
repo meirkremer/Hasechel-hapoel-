@@ -1,47 +1,45 @@
 ---
 layout: default
-title: "המהדורה היומית"
-description: "הכתבות העדכניות בארבעת מדורי השכל הפועל, לצד ניסוי חזותי מתחלף."
+description: "כתבות, רעיונות ותגליות ממגוון תחומי ידע."
 ---
-<section class="section edition-section" id="articles">
-  <div class="section-heading">
-    <div><p class="eyebrow"><span></span> רעיונות, תופעות ותגליות</p><h2>המהדורה היומית</h2></div>
-    <span class="section-index">לקרוא <i>·</i> להבין <i>·</i> להעמיק</span>
-  </div>
-  <div class="edition-grid">
-    {% for sector in site.data.sectors %}
-      {% unless sector.slug == "images" %}
-        {% assign items = site.articles | where: "sector", sector.slug | sort: "date" | reverse %}
-        {% if items.size > 0 %}
-          {% assign latest = items | first %}
-          {% include article-content.html article=latest %}
-        {% else %}
-          <div class="edition-card empty-card"><span>התוכן במדור {{ sector.title }} יופיע כאן אוטומטית.</span></div>
-        {% endif %}
-      {% endunless %}
-    {% endfor %}
-  </div>
-</section>
-
 {% assign latest_visual = site.visuals | sort: "date" | reverse | first %}
 {% if latest_visual %}
-<section class="section visual-edition-section" id="visual-lab">
-  <div class="section-heading">
-    <div><p class="eyebrow"><span></span> ניסוי חזותי יומי</p><h2>מעבדת הדימויים</h2></div>
-    <span class="section-index"><a href="{{ '/sectors/images.html' | relative_url }}">לכל הניסויים ←</a></span>
-  </div>
-  <a class="visual-edition-feature" href="{{ latest_visual.url | relative_url }}">
-    <div class="visual-edition-image">
-      <img src="{{ latest_visual.image | relative_url }}" alt="{{ latest_visual.image_alt | escape }}" loading="lazy">
-      <span class="visual-edition-stamp">ניסוי מס׳ {{ site.visuals.size }}</span>
+  {% assign related_article = site.articles | where: "title", latest_visual.article_title | first %}
+  <section class="home-visual-section" id="daily-view" aria-labelledby="daily-view-title">
+    <div class="home-visual-heading">
+      <p class="eyebrow">המבט היומי</p>
+      <a class="visual-all-link" href="{{ '/sectors/images.html' | relative_url }}">כל הדימויים ←</a>
     </div>
-    <div class="visual-edition-copy">
-      <p class="visual-style-label">{{ latest_visual.style_name }} <span>·</span> {{ latest_visual.style_family }}</p>
-      <h3>{{ latest_visual.title | escape }}</h3>
-      <p>{{ latest_visual.summary | escape }}</p>
-      <span class="visual-read-link">לצפייה בתמונה ובהסבר <b>←</b></span>
-      <span class="visual-source-line">מבוסס על הכתבה: {{ latest_visual.article_title | escape }}</span>
+    <div class="home-visual-feature">
+      <a class="home-visual-image-link" href="{{ latest_visual.url | relative_url }}" aria-label="לצפייה בתמונה: {{ latest_visual.title | escape }}">
+        <img src="{{ latest_visual.image | relative_url }}" alt="{{ latest_visual.image_alt | escape }}" fetchpriority="high">
+      </a>
+      <div class="home-visual-copy">
+        <p class="visual-style-label">{{ latest_visual.style_name | escape }} <span>·</span> {{ latest_visual.style_family | escape }}</p>
+        <h1 id="daily-view-title"><a href="{{ latest_visual.url | relative_url }}">{{ latest_visual.title | escape }}</a></h1>
+        <p class="home-visual-summary">{{ latest_visual.summary | escape }}</p>
+        {% if related_article %}
+          <p class="home-visual-source">בהשראת הכתבה: <a href="{{ related_article.url | relative_url }}">{{ latest_visual.article_title | escape }}</a></p>
+        {% else %}
+          <p class="home-visual-source">בהשראת הכתבה: <a href="{{ latest_visual.article_url | relative_url }}">{{ latest_visual.article_title | escape }}</a></p>
+        {% endif %}
+      </div>
     </div>
-  </a>
-</section>
+  </section>
 {% endif %}
+
+{% assign all_articles = site.articles | sort: "date" | reverse %}
+<section class="home-articles-section" id="articles" aria-label="הכתבות האחרונות">
+  {% if all_articles.size > 0 %}
+    <div class="article-list">
+      {% for article in all_articles %}
+        {% assign sector_latest = site.articles | where: "sector", article.sector | sort: "date" | reverse | first %}
+        {% if sector_latest.url == article.url %}
+          {% include article-content.html article=article %}
+        {% endif %}
+      {% endfor %}
+    </div>
+  {% else %}
+    <p class="empty-state">עדיין לא פורסמו כתבות.</p>
+  {% endif %}
+</section>

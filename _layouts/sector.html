@@ -1,17 +1,18 @@
 ---
 layout: default
 ---
-<section class="section sector-section">
-  <div class="section-heading">
-    <div><p class="eyebrow"><span></span> {{ page.eyebrow }}</p><h2>{{ page.title }}</h2></div>
-    <span class="section-index"><a href="{{ '/' | relative_url }}">חזרה למהדורה ←</a></span>
-  </div>
+<section class="sector-page">
+  <header class="sector-page-header">
+    <h1>{{ page.title | escape }}</h1>
+  </header>
   {% assign items = site.articles | where: "sector", page.sector | sort: "date" | reverse %}
   {% if items.size > 0 %}
-    <div class="edition-grid sector-grid">
-      {% for article in items %}{% include article-content.html article=article %}{% endfor %}
+    <div class="article-list">
+      {% for article in items %}
+        {% include article-content.html article=article %}
+      {% endfor %}
     </div>
   {% else %}
-    <div class="empty-state"><h2>המדור עדיין מתכונן</h2><p>התוכן במדור זה יופיע כאן באופן אוטומטי כאשר תועלה אליו כתבת Markdown.</p></div>
+    <p class="empty-state">עדיין לא פורסמו כתבות במדור זה.</p>
   {% endif %}
 </section>
