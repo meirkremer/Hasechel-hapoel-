@@ -1,11 +1,11 @@
 ---
 layout: default
 ---
-<section class="section visual-sector-section">
-  <div class="section-heading">
-    <div><p class="eyebrow"><span></span> {{ page.eyebrow }}</p><h2>{{ page.title }}</h2></div>
-    <span class="section-index"><a href="{{ '/' | relative_url }}">חזרה למהדורה ←</a></span>
-  </div>
+<section class="visual-sector-page">
+  <header class="sector-page-header">
+    <h1>{{ page.title | escape }}</h1>
+    <a class="visual-back-link" href="{{ '/' | append: '#daily-view' | relative_url }}">חזרה למבט היומי ←</a>
+  </header>
   {% assign visuals = site.visuals | sort: "date" | reverse %}
   {% if visuals.size > 0 %}
     <div class="visual-grid">
@@ -14,6 +14,6 @@ layout: default
       {% endfor %}
     </div>
   {% else %}
-    <div class="empty-state"><h2>המעבדה עדיין מתכוננת</h2><p>הניסוי הראשון יופיע כאן לאחר יצירת תמונה והעלאת קובץ Markdown מתאים.</p></div>
+    <p class="empty-state">עדיין לא פורסמו דימויים.</p>
   {% endif %}
 </section>
