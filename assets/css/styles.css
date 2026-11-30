@@ -191,3 +191,32 @@ body{background:#fff;color:var(--ink);font-family:"Assistant",Arial,sans-serif}
  .home-visual-copy h1{font-size:26px}
  .article-list-title{font-size:21px}
 }
+
+
+/* Tablet portrait reading comfort: tuned for 10-inch screens */
+@media (min-width: 701px) and (max-width: 1100px) and (orientation: portrait){
+  .home-visual-section,.home-articles-section,.sector-page,.visual-sector-page{
+    width: min(760px, calc(100% - 64px));
+  }
+  .home-visual-section{padding-top:34px;padding-bottom:38px}
+  .home-visual-copy h1{font-size:34px;line-height:1.4}
+  .home-visual-summary{font-size:18px;line-height:2}
+  .home-visual-source{font-size:14px;line-height:1.9}
+  .article-list-item{padding:25px 0 28px}
+  .article-list-sector{font-size:14px;margin-bottom:9px}
+  .article-list-title{font-size:30px;line-height:1.45;margin-bottom:9px}
+  .article-list-summary{font-size:18px;line-height:2}
+  .sector-page{padding-top:42px}
+  .sector-page-header h1{font-size:48px}
+  .article-page{width:min(760px,calc(100% - 64px));padding-top:48px}
+  .article-back-link{font-size:15px;margin-bottom:26px}
+  .article-sector-label,.article-meta time{font-size:14px}
+  .article-header h1{font-size:48px;line-height:1.4}
+  .article-header .article-summary{font-size:21px;line-height:2}
+  .article-page-body{font-size:20px;line-height:2.05}
+  .article-page-body h2{font-size:2rem;line-height:1.5}
+  .article-page-body h3{font-size:1.65rem;line-height:1.5}
+  .article-page-body li{margin:.7rem 0}
+  .article-page-body blockquote{font-size:1.45rem;line-height:1.9}
+  .article-footer-nav a{font-size:15px}
+}
