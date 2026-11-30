@@ -6,9 +6,9 @@ summary: "ב־1927 ניסח פארנסוורת׳ דרך להפוך תמונה ל
 
 פטנט אמריקאי US 1,773,980 A · Philo T. Farnsworth · בקשה מס׳ 159,540 · הוגשה ב־7 בינואר 1927 · הוענקה ב־26 באוגוסט 1930 · משפחת פטנטים 22572980
 
-![שלושה גברים בחליפות בישיבה; לפי קטלוג ספריית הקונגרס, בתצלום מ־19 בינואר 1939 מתועדים הממציא Philo T. Farnsworth, מזכיר החברה George Everson ועוזר שר המסחר Richard C. Patterson Jr.](https://upload.wikimedia.org/wikipedia/commons/5/51/Television_inventor_tells_Economic_Committee_of_difficulties_in_getting_patents._Washington%2C_D.C.%2C_Jan._19._Philo_T._Farnsworth%2C_who_conceived_the_principle_of_television_when_14_years_old_LCCN2016874827.jpg)
+![שלושה גברים בחליפות יושבים זה לצד זה. כיתוב הקטלוג של ספריית הקונגרס מזהה את Philo T. Farnsworth ואת Richard C. Patterson Jr.; הזיהוי של George Everson מסומן בסימן שאלה.](https://upload.wikimedia.org/wikipedia/commons/5/51/Television_inventor_tells_Economic_Committee_of_difficulties_in_getting_patents._Washington%2C_D.C.%2C_Jan._19._Philo_T._Farnsworth%2C_who_conceived_the_principle_of_television_when_14_years_old_LCCN2016874827.jpg)
 
-*פארנסוורת׳ בדיון בוושינגטון על הקשיים בהגנה על פטנטים, 19 בינואר 1939. צילום: Harris & Ewing, באדיבות ספריית הקונגרס. נחלת הכלל בארצות הברית; אין מגבלות זכויות ידועות לפי הקטלוג. [דף הקובץ והרישיון](https://commons.wikimedia.org/wiki/File:Television_inventor_tells_Economic_Committee_of_difficulties_in_getting_patents._Washington,_D.C.,_Jan._19._Philo_T._Farnsworth,_who_conceived_the_principle_of_television_when_14_years_old_LCCN2016874827.jpg).*
+*לפי כיתוב הקטלוג של ספריית הקונגרס, הצילום נעשה ב־19 בינואר 1939 בעת דיון בוושינגטון על קשיי הפטנטים של פארנסוורת׳. הקטלוג מציין שהכיתוב ההיסטורי לא אומת במלואו, ומסמן את זיהוי George Everson בסימן שאלה. צילום: Harris & Ewing; ספריית הקונגרס מציינת שאין מגבלות שימוש ידועות, והקובץ מסומן כנחלת הכלל בארצות הברית. [דף הקובץ והרישיון](https://commons.wikimedia.org/wiki/File:Television_inventor_tells_Economic_Committee_of_difficulties_in_getting_patents._Washington,_D.C.,_Jan._19._Philo_T._Farnsworth,_who_conceived_the_principle_of_television_when_14_years_old_LCCN2016874827.jpg).*
 
 > **[שאלו את ChatGPT על הכתבה](https://chatgpt.com/?q=Read%20this%20article%20and%20help%20me%20ask%20questions%20about%20it%3A%20https%3A%2F%2Fhasechel-hapoel.cc.cd%2Farticles%2Fpatents%2F2026-11-30-08-20-00-farnsworth-electronic-image%2F)**
 
