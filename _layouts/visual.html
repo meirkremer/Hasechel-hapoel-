@@ -1,43 +1,38 @@
 ---
 layout: default
 ---
-{% assign related_article = site.articles | where: "title", page.article_title | first %}
 <article class="visual-page">
   <header class="visual-page-header">
     <a class="visual-back-link" href="{{ '/' | append: '#daily-view' | relative_url }}">← חזרה למבט היומי</a>
-    <p class="eyebrow">המבט היומי</p>
+    <p class="eyebrow">המבט היומי · מחקר סגנון חזותי</p>
     <h1>{{ page.title | escape }}</h1>
     <div class="visual-meta">
-      <span class="visual-style-pill">{{ page.style_name | escape }}</span>
-      <span>{{ page.style_family | escape }}</span>
+      {% if page.style_name %}<span class="visual-style-pill">{{ page.style_name | escape }}</span>{% endif %}
+      {% if page.style_family %}<span>{{ page.style_family | escape }}</span>{% endif %}
       <time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: "%d.%m.%Y" }}</time>
+      {% if page.visual_status == "failed" %}<span class="visual-status-failed">הניסוי לא הצליח</span>{% endif %}
     </div>
   </header>
+  {% if page.image %}
   <figure class="visual-main-figure">
-    <img src="{{ page.image | relative_url }}" alt="{{ page.image_alt | escape }}" fetchpriority="high">
-    <figcaption>תמונה שנוצרה בבינה מלאכותית כפרשנות חזותית לרעיון מתוך הכתבה המקורית.</figcaption>
+    <img src="{{ page.image | relative_url }}" alt="{{ page.image_alt | default: page.title | escape }}" fetchpriority="high">
+    {% if page.image_caption %}<figcaption>{{ page.image_caption | escape }}</figcaption>{% endif %}
   </figure>
+  {% else %}
+  <div class="visual-no-image" role="status">
+    <strong>לא נוצרה תמונה לניסוי זה.</strong>
+    <span>הכתבה מתעדת את ניסיון היצירה ואת סיבת הכישלון.</span>
+  </div>
+  {% endif %}
+  {% if page.style_description %}
   <section class="visual-style-context">
-    <div>
-      <h2>{{ page.style_name | escape }}</h2>
-      <p>{{ page.style_description | escape }}</p>
-    </div>
-    <div class="visual-style-facts">
-      <span>משפחת סגנון</span><strong>{{ page.style_family | escape }}</strong>
-    </div>
+    <div><h2>{{ page.style_name | default: "הסגנון הנבחר" | escape }}</h2><p>{{ page.style_description | escape }}</p></div>
+    {% if page.style_family %}<div class="visual-style-facts"><span>משפחת סגנון</span><strong>{{ page.style_family | escape }}</strong></div>{% endif %}
   </section>
+  {% endif %}
   <div class="visual-explanation article-body">{{ content }}</div>
-  <aside class="visual-related-article">
-    <h2>הכתבה שמאחורי התמונה</h2>
-    <p>התמונה היא פרשנות חזותית לרעיון מתוך הכתבה, ואינה מחליפה את ההסבר והמקורות שבה.</p>
-    {% if related_article %}
-      <a href="{{ related_article.url | relative_url }}">לקריאת הכתבה המלאה ←</a>
-    {% else %}
-      <a href="{{ page.article_url | relative_url }}">לקריאת הכתבה המלאה ←</a>
-    {% endif %}
-  </aside>
-  <nav class="article-footer-nav" aria-label="ניווט בתמונה">
+  <nav class="article-footer-nav" aria-label="ניווט בתוכן החזותי">
     <a href="{{ '/' | append: '#daily-view' | relative_url }}">← חזרה למבט היומי</a>
-    <a href="{{ '/' | relative_url }}">לעמוד הראשי</a>
+    <a href="{{ '/sectors/images.html' | relative_url }}">לארכיון הדימויים</a>
   </nav>
 </article>
