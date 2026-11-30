@@ -1,10 +1,14 @@
 <a class="visual-card" href="{{ include.visual.url | relative_url }}">
-  <div class="visual-card-image"><img src="{{ include.visual.image | relative_url }}" alt="{{ include.visual.image_alt | escape }}" loading="lazy"></div>
+  {% if include.visual.image %}
+  <div class="visual-card-image"><img src="{{ include.visual.image | relative_url }}" alt="{{ include.visual.image_alt | default: include.visual.title | escape }}" loading="lazy"></div>
+  {% else %}
+  <div class="visual-card-no-image">לא נוצרה תמונה</div>
+  {% endif %}
   <div class="visual-card-copy">
-    <p class="visual-style-label">{{ include.visual.style_name | escape }} <span>·</span> {{ include.visual.style_family | escape }}</p>
+    {% if include.visual.style_name %}<p class="visual-style-label">{{ include.visual.style_name | escape }}{% if include.visual.style_family %}<span>·</span>{{ include.visual.style_family | escape }}{% endif %}</p>{% endif %}
     <h3>{{ include.visual.title | escape }}</h3>
     <p>{{ include.visual.summary | escape }}</p>
-    <span class="visual-read-link">לתמונה ולהסבר <b>←</b></span>
-    <span class="visual-source-line">בהשראת: {{ include.visual.article_title | escape }}</span>
+    {% if include.visual.visual_status == "failed" %}<span class="visual-status-failed">הניסוי לא הצליח</span>{% endif %}
+    <span class="visual-read-link">לכתבה המלאה <b>←</b></span>
   </div>
 </a>
