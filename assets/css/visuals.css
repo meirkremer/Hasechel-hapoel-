@@ -1,88 +1,59 @@
-/* Visual laboratory — editorial image sector */
-.visual-edition-section{padding-top:12px}
-.visual-edition-feature{display:grid;grid-template-columns:1.12fr .88fr;gap:38px;align-items:center;color:inherit;text-decoration:none;border-bottom:1px solid var(--line);padding-bottom:32px}
-.visual-edition-image{position:relative;overflow:hidden;background:#e8e0d1;aspect-ratio:3/2}
-.visual-edition-image img{display:block;width:100%;height:100%;object-fit:cover}
-.visual-edition-stamp{position:absolute;top:14px;right:14px;background:var(--paper);color:var(--green);padding:7px 11px;font-size:10px}
-.visual-edition-copy{padding:10px 0}
-.visual-style-label{margin:0 0 13px;color:var(--rust);font-size:11px;font-weight:700;letter-spacing:.025em}
-.visual-style-label span{padding:0 5px;color:#b8a78e}
-.visual-edition-copy h3{font:500 clamp(31px,4vw,48px)/1.16 "Noto Serif Hebrew",Georgia,serif;margin:0 0 15px}
-.visual-edition-copy>p:not(.visual-style-label){font-size:14px;line-height:1.95;color:#64665e;margin:0}
-.visual-read-link{display:inline-block;margin-top:20px;color:var(--green);font-size:12px;font-weight:700}
-.visual-read-link b{padding-right:7px;color:var(--rust);font-size:17px}
-.visual-source-line{display:block;margin-top:17px;padding-top:12px;border-top:1px solid var(--line);font-size:10px;line-height:1.7;color:var(--muted)}
-.visual-page{width:min(900px,calc(100% - 40px));margin:0 auto;padding:48px 0 80px}
-.visual-page-header{max-width:760px;margin:0 auto 28px}
-.visual-back-link{display:inline-block;margin-bottom:34px;color:var(--green);font-size:11px;text-decoration:none}
-.visual-page-header .eyebrow{margin-bottom:12px}
-.visual-page-header h1{font:500 clamp(39px,6vw,65px)/1.13 "Noto Serif Hebrew",Georgia,serif;letter-spacing:-.025em;margin:0 0 18px}
-.visual-meta{display:flex;align-items:center;gap:12px;flex-wrap:wrap;color:var(--muted);font-size:11px}
-.visual-style-pill{display:inline-block;padding:6px 11px;background:#e7e9df;color:var(--green);border:1px solid #c8d1c5}
-.visual-meta time{margin-right:auto;direction:ltr}
-.visual-main-figure{margin:0 0 38px}
-.visual-main-figure img{display:block;width:100%;height:auto;max-height:660px;object-fit:contain;background:#e8e0d1}
-.visual-main-figure figcaption{padding:10px 2px;color:var(--muted);font-size:10px;line-height:1.7}
-.visual-style-context{display:grid;grid-template-columns:1fr 190px;gap:28px;padding:25px 0;border-top:1px solid var(--ink);border-bottom:1px solid var(--line)}
-.visual-style-context h2{font:500 30px/1.2 "Noto Serif Hebrew",Georgia,serif;margin:0 0 10px}
-.visual-style-context p:not(.eyebrow){font-size:13px;line-height:1.9;color:#62645d;margin:0}
-.visual-style-facts{display:flex;flex-direction:column;gap:5px;align-content:start;font-size:10px;color:var(--muted)}
-.visual-style-facts strong{font-size:12px;color:var(--ink);font-weight:600;margin-bottom:10px;overflow-wrap:anywhere}
-.visual-explanation{max-width:720px;margin:30px auto 42px}
-.visual-explanation h2{font:500 27px/1.3 "Noto Serif Hebrew",Georgia,serif;margin:32px 0 10px}
-.visual-explanation p{font-size:15px;line-height:2;color:#41463f}
-.visual-related-article{padding:25px 28px;background:var(--paper-2);border-right:3px solid var(--rust)}
-.visual-related-article h2{font:500 25px/1.3 "Noto Serif Hebrew",Georgia,serif;margin:0 0 10px}
-.visual-related-article>p:not(.eyebrow){font-size:12px;line-height:1.8;color:#66675e;margin:0}
-.visual-related-article a{display:inline-block;margin-top:17px;color:var(--green);font-size:12px;font-weight:700;text-decoration:none}
-.visual-related-article a b{padding-right:7px;color:var(--rust);font-size:17px}
-.visual-page .article-footer-nav{display:flex;justify-content:space-between;gap:15px;margin-top:32px;padding-top:17px;border-top:1px solid var(--line)}
-.visual-page .article-footer-nav a{font-size:11px;color:var(--green);text-decoration:none}
-.visual-sector-section{padding-top:62px}
-.visual-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px}
-.visual-card{display:flex;flex-direction:column;color:inherit;text-decoration:none;border-bottom:1px solid var(--line);padding-bottom:22px}
-.visual-card-image{aspect-ratio:3/2;overflow:hidden;background:#e8e0d1}
-.visual-card-image img{display:block;width:100%;height:100%;object-fit:cover;transition:transform .35s ease}
-.visual-card:hover .visual-card-image img{transform:scale(1.025)}
-.visual-card-copy{padding:17px 2px 0}
-.visual-card-copy h3{font:500 27px/1.25 "Noto Serif Hebrew",Georgia,serif;margin:0 0 9px}
-.visual-card-copy>p:not(.visual-style-label){font-size:12px;line-height:1.8;color:var(--muted);margin:0}
-.visual-card-copy .visual-read-link{margin-top:12px}
-@media(max-width:700px){.visual-edition-feature{grid-template-columns:1fr;gap:20px}.visual-edition-copy h3{font-size:34px}.visual-style-context{grid-template-columns:1fr;gap:15px}.visual-style-facts{display:grid;grid-template-columns:auto 1fr;column-gap:12px;align-items:baseline}.visual-style-facts strong{margin-bottom:5px}.visual-grid{grid-template-columns:1fr;gap:24px}.visual-page{width:calc(100% - 36px);padding-top:32px}.visual-page-header h1{font-size:42px}.visual-explanation p{font-size:14px}.visual-related-article{padding:20px}.visual-page .article-footer-nav{flex-direction:column}}
-
-
-/* Visual content follows the same restrained editorial language */
+/* Daily view — independent art-style study */
 .home-visual-section .eyebrow{display:block}
+.home-visual-feature{align-items:center}
+.home-visual-image-link img{object-fit:contain;background:#f3f3f1}
+.home-visual-feature-no-image{grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr)}
+.home-visual-no-image,.visual-no-image,.visual-card-no-image{display:flex;align-items:center;justify-content:center;flex-direction:column;gap:8px;min-height:190px;padding:28px;background:#f5f5f3;color:#666;text-align:center;font-size:13px;line-height:1.8}
+.home-visual-status,.visual-status-failed{display:inline-block;margin-top:14px;padding:5px 9px;border:1px solid #bbb;color:#555;font-size:11px}
 .visual-page,.visual-sector-page{color:#222}
-.visual-page{width:min(900px,calc(100% - 48px));padding:38px 0 75px}
+.visual-page{width:min(900px,calc(100% - 48px));margin:0 auto;padding:38px 0 75px}
 .visual-page-header{max-width:780px;margin:0 auto 24px}
-.visual-back-link{color:#666;font-size:11px;text-decoration:none}
+.visual-back-link{display:inline-block;margin-bottom:30px;color:#666;font-size:11px;text-decoration:none}
 .visual-back-link:hover{text-decoration:underline;text-underline-offset:3px}
 .visual-page-header .eyebrow{display:block;color:#777;font-size:11px;letter-spacing:0}
-.visual-page-header h1{font-weight:600;letter-spacing:-.03em}
-.visual-style-pill{background:#f3f3f1;color:#555;border:1px solid #ddd}
-.visual-main-figure img{background:#f2f2ef}
-.visual-main-figure figcaption{font-size:11px;color:#777}
-.visual-style-context{border-top:1px solid #333;border-bottom:1px solid #ddd}
-.visual-style-context h2,.visual-explanation h2,.visual-related-article h2{font-family:"Noto Serif Hebrew",Georgia,serif;font-weight:600}
-.visual-style-context p:not(.eyebrow),.visual-explanation p{color:#4d4d4d}
-.visual-related-article{background:#f7f7f5;border-right:2px solid #888}
-.visual-related-article a{color:#333}
+.visual-page-header h1{font:600 clamp(35px,5.5vw,58px)/1.3 "Noto Serif Hebrew",Georgia,serif;letter-spacing:-.03em;margin:0 0 18px}
+.visual-meta{display:flex;align-items:center;gap:12px;flex-wrap:wrap;color:#777;font-size:11px}
+.visual-meta time{margin-right:auto;direction:ltr}
+.visual-style-pill{display:inline-block;padding:6px 11px;background:#f3f3f1;color:#555;border:1px solid #ddd}
+.visual-main-figure{margin:0 0 35px}
+.visual-main-figure img{display:block;width:100%;height:auto;max-height:760px;object-fit:contain;background:#f3f3f1}
+.visual-main-figure figcaption{padding:10px 2px;color:#777;font-size:11px;line-height:1.7}
+.visual-style-context{display:grid;grid-template-columns:1fr 190px;gap:28px;padding:25px 0;border-top:1px solid #333;border-bottom:1px solid #ddd}
+.visual-style-context h2,.visual-explanation h2{font:600 29px/1.3 "Noto Serif Hebrew",Georgia,serif;margin:0 0 10px}
+.visual-style-context p{font-size:14px;line-height:1.9;color:#555;margin:0}
+.visual-style-facts{display:flex;flex-direction:column;gap:5px;font-size:10px;color:#777}
+.visual-style-facts strong{font-size:12px;color:#222;font-weight:600}
+.visual-explanation{max-width:740px;margin:32px auto 42px;font:400 16px/2 "Assistant",Arial,sans-serif;color:#333}
+.visual-explanation h2{margin:34px 0 12px}
+.visual-explanation h3{font:600 22px/1.4 "Noto Serif Hebrew",Georgia,serif;margin:27px 0 9px}
+.visual-explanation p{margin:14px 0;line-height:2}
+.visual-explanation a{color:#333;text-underline-offset:3px}
+.visual-page .article-footer-nav{display:flex;justify-content:space-between;gap:15px;margin-top:35px;padding-top:18px;border-top:1px solid #ddd}
+.visual-page .article-footer-nav a{font-size:11px;color:#444;text-decoration:none}
 .visual-sector-page{width:min(900px,calc(100% - 64px));margin:0 auto;padding:42px 0 80px}
-.visual-sector-page .sector-page-header{display:flex;align-items:baseline;justify-content:space-between;gap:20px}
+.visual-sector-page .sector-page-header{display:block;margin-bottom:25px;padding-bottom:18px;border-bottom:1px solid #222}
 .visual-sector-page .sector-page-header h1{font:600 clamp(34px,5vw,49px)/1.25 "Noto Serif Hebrew",Georgia,serif;margin:0}
-.visual-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:28px 24px}
-.visual-card{border-bottom:1px solid #ddd}
-.visual-card-image{background:#f1f1ee}
-.visual-card-copy h3{font-weight:600}
-.visual-card-copy>p:not(.visual-style-label){font-size:13px;color:#666}
-.visual-style-label{color:#777;font-weight:500}
-.visual-read-link{color:#444}
-.visual-source-line{color:#888;border-color:#ddd}
+.visual-sector-description{max-width:650px;color:#666;font-size:14px;line-height:1.8}
+.visual-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px 24px}
+.visual-card{display:flex;flex-direction:column;color:inherit;text-decoration:none;border-bottom:1px solid #ddd;padding-bottom:20px}
+.visual-card-image{aspect-ratio:3/2;overflow:hidden;background:#f1f1ee}
+.visual-card-image img{display:block;width:100%;height:100%;object-fit:contain}
+.visual-card-copy{padding:15px 2px 0}
+.visual-card-copy h3{font:600 25px/1.35 "Noto Serif Hebrew",Georgia,serif;margin:0 0 8px}
+.visual-card-copy>p:not(.visual-style-label){font-size:13px;line-height:1.8;color:#666;margin:0}
+.visual-card-copy .visual-read-link{display:inline-block;margin-top:12px;color:#444;font-size:11px;font-weight:600}
+.visual-card-copy .visual-read-link b{padding-right:7px}
+.visual-card-no-image{aspect-ratio:3/2;min-height:0}
+.visual-card:hover .visual-card-image img{transform:scale(1.015);transition:transform .3s ease}
 @media(max-width:700px){
+ .home-visual-feature{grid-template-columns:1fr;gap:17px}
+ .home-visual-feature-no-image{grid-template-columns:1fr}
+ .home-visual-image-link{aspect-ratio:16/10}
  .visual-page{width:calc(100% - 36px);padding:28px 0 55px}
  .visual-page-header h1{font-size:37px}
- .visual-sector-page{width:calc(100% - 36px);padding:30px 0 55px}
- .visual-sector-page .sector-page-header{align-items:flex-start;flex-direction:column;gap:8px}
+ .visual-style-context{grid-template-columns:1fr;gap:15px}
  .visual-grid{grid-template-columns:1fr;gap:23px}
+ .visual-sector-page{width:calc(100% - 36px);padding:30px 0 55px}
+ .visual-page .article-footer-nav{flex-direction:column}
+ .visual-explanation{font-size:15px}
 }
