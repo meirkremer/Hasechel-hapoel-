@@ -4,16 +4,13 @@ layout: default
 <section class="visual-sector-page">
   <header class="sector-page-header">
     <h1>{{ page.title | escape }}</h1>
+    <p class="visual-sector-description">{{ page.description | escape }}</p>
     <a class="visual-back-link" href="{{ '/' | append: '#daily-view' | relative_url }}">חזרה למבט היומי ←</a>
   </header>
   {% assign visuals = site.visuals | sort: "date" | reverse %}
   {% if visuals.size > 0 %}
-    <div class="visual-grid">
-      {% for visual in visuals %}
-        {% include visual-card.html visual=visual %}
-      {% endfor %}
-    </div>
+  <div class="visual-grid">{% for visual in visuals %}{% include visual-card.html visual=visual %}{% endfor %}</div>
   {% else %}
-    <p class="empty-state">עדיין לא פורסמו דימויים.</p>
+  <p class="empty-state">עדיין לא פורסמו ניסויים חזותיים.</p>
   {% endif %}
 </section>
