@@ -11,8 +11,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Assistant:wght@300;400;500;600;700;800&family=Noto+Serif+Hebrew:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="{{ '/assets/css/styles.css' | relative_url }}?v=20261130-1">
-  <link rel="stylesheet" href="{{ '/assets/css/visuals.css' | relative_url }}?v=20261130-3">
+  <link rel="stylesheet" href="{{ '/assets/css/styles.css' | relative_url }}?v=20261207-1">
 </head>
 <body>
   <header class="site-header">
@@ -22,11 +21,8 @@
     </a>
     <nav aria-label="ניווט ראשי">
       {% for sector in site.data.sectors %}
-        {% unless sector.slug == "images" %}
-          <a href="{{ '/sectors/' | append: sector.slug | append: '.html' | relative_url }}">{{ sector.title }}</a>
-        {% endunless %}
+        <a href="{{ '/sectors/' | append: sector.slug | append: '.html' | relative_url }}">{{ sector.title }}</a>
       {% endfor %}
-      <a href="{{ '/' | append: '#daily-view' | relative_url }}">המבט היומי</a>
     </nav>
   </header>
   <main id="main-content">{{ content }}</main>

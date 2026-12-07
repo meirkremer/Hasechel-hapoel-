@@ -2,31 +2,6 @@
 layout: default
 description: "כתבות, רעיונות ותגליות ממגוון תחומי ידע."
 ---
-{% assign latest_visual = site.visuals | sort: "date" | reverse | first %}
-{% if latest_visual %}
-<section class="home-visual-section" id="daily-view" aria-labelledby="daily-view-title">
-  <div class="home-visual-heading">
-    <p class="eyebrow">המבט היומי</p>
-    <a class="visual-all-link" href="{{ '/sectors/images.html' | relative_url }}">ארכיון הדימויים ←</a>
-  </div>
-  <div class="home-visual-feature{% unless latest_visual.image %} home-visual-feature-no-image{% endunless %}">
-    {% if latest_visual.image %}
-    <a class="home-visual-image-link" href="{{ latest_visual.url | relative_url }}" aria-label="לצפייה בתמונה: {{ latest_visual.title | escape }}">
-      <img src="{{ latest_visual.image | relative_url }}" alt="{{ latest_visual.image_alt | default: latest_visual.title | escape }}" fetchpriority="high">
-    </a>
-    {% else %}
-    <div class="home-visual-no-image" role="status">לא נוצרה תמונה בניסוי זה</div>
-    {% endif %}
-    <div class="home-visual-copy">
-      {% if latest_visual.style_name %}<p class="visual-style-label">{{ latest_visual.style_name | escape }}{% if latest_visual.style_family %}<span>·</span>{{ latest_visual.style_family | escape }}{% endif %}</p>{% endif %}
-      <h1 id="daily-view-title"><a href="{{ latest_visual.url | relative_url }}">{{ latest_visual.title | escape }}</a></h1>
-      <p class="home-visual-summary">{{ latest_visual.summary | escape }}</p>
-      {% if latest_visual.visual_status == "failed" %}<p class="home-visual-status">תוצאת הניסוי: לא הצליח</p>{% endif %}
-    </div>
-  </div>
-</section>
-{% endif %}
-
 {% assign all_articles = site.articles | sort: "date" | reverse %}
 <section class="home-articles-section" id="articles" aria-label="הכתבות האחרונות">
   {% if all_articles.size > 0 %}
